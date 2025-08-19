@@ -1,26 +1,26 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@theme {
+  --color-green-500: #aad7b8;
+  --color-green-100: #fff7e4;
+  --color-orange-500: #f7c236;
+  --color-orange-100: #f6d47a;
+  --color-blue-100: #fbc6fd;
+  --color-green-900: #526052;
+  
+  --font-ibm-plex-mono-thin: 100 normal;
+  --font-ibm-plex-mono-extralight: 200 normal;
+  --font-ibm-plex-mono-light: 300 normal;
+  --font-ibm-plex-mono-regular: 400 normal;
+  --font-ibm-plex-mono-medium: 500 normal;
+  --font-ibm-plex-mono-semibold: 600 normal;
+  --font-ibm-plex-mono-bold: 700 normal;
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  --font-ibm-plex-mono-thin-italic: 100 italic;
+  --font-ibm-plex-mono-extralight-italic: 200 italic;
+  --font-ibm-plex-mono-light-italic: 300 italic;
+  --font-ibm-plex-mono-regular-italic: 400 italic;
+  --font-ibm-plex-mono-medium-italic: 500 italic;
+  --font-ibm-plex-mono-semibold-italic: 600 italic;
+  --font-ibm-plex-mono-bold-italic: 700 italic;
 }
